@@ -1,0 +1,85 @@
+# -------------------------
+# Node.js / Next.js
+# -------------------------
+node_modules/
+.next/
+out/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Python backend
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+.env/
+.python-version
+
+# ML & model files
+models/
+*.h5
+*.pt
+*.pth
+*.pkl
+
+# Training data
+data/
+datasets/
+project/python_backend/ml*/checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -------------------------
+# Build / Compiled
+# -------------------------
+*.log
+*.lock
+*.tmp
+*.cache/
+.cache-loader/
+
+# -------------------------
+# Package managers
+# -------------------------
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# -------------------------
+# Temporary files
+# -------------------------
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# -------------------------
+# Others
+# -------------------------
+coverage/
+logs/
